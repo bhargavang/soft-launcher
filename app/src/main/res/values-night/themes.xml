@@ -1,0 +1,11 @@
+<resources>
+    <style name="Theme.Soft" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowShowWallpaper">true</item>
+    </style>
+    <!-- The Soft app screen (widget + setup help): a plain Soft background, no wallpaper -->
+    <style name="Theme.Soft.Setup" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/ground</item>
+        <item name="android:windowShowWallpaper">false</item>
+    </style>
+</resources>

@@ -1,0 +1,15 @@
+.gradle/
+build/
+app/build/
+local.properties
+.idea/
+*.iml
+.DS_Store
+captures/
+# signing key and its password never go in git
+keystore/
+*.jks
+*.keystore
+
+# built installers (attach to a release instead of committing)
+dist/

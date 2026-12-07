@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- A raised rounded square with a small copper dot: the Soft mark -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#22314F"
+        android:strokeWidth="4"
+        android:pathData="M45,34 h18 a11,11 0 0 1 11,11 v18 a11,11 0 0 1 -11,11 h-18 a11,11 0 0 1 -11,-11 v-18 a11,11 0 0 1 11,-11 z" />
+    <path
+        android:fillColor="#C98D5C"
+        android:pathData="M54,49 a5,5 0 1 0 0.01,0 z" />
+</vector>
